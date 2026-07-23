@@ -10,6 +10,7 @@ galaxy_info:
     - name: "Ubuntu"
       versions:
         - "noble"
+        - "resolute"
     - name: "Rocky"
       versions:
         - "8"
@@ -24,6 +25,7 @@ galaxy_info:
       versions:
         - "8"
         - "9"
+        - "10"
 
   galaxy_tags:
     - bdd
